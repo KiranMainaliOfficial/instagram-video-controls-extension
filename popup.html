@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 260px; padding: 14px; font-family: sans-serif; }
+    h1 { font-size: 15px; margin: 0 0 8px; }
+    p { font-size: 13px; color: #444; line-height: 1.5; margin: 0 0 10px; }
+    label { font-size: 13px; display: flex; gap: 8px; align-items: center; }
+    code { background: #f0f0f0; padding: 1px 4px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Insta Video Controls</h1>
+  <p>Adds play / pause, seek, volume, speed and fullscreen to Instagram videos. Works on Reels and feed videos on <code>instagram.com</code>.</p>
+  <label><input type="checkbox" id="enabled" checked> Enable controls</label>
+  <label style="margin-top:6px;"><input type="checkbox" id="autoUnmute"> Auto-unmute new videos</label>
+  <p style="margin-top:10px;">Hover over a video to see the bar. If a Reel changes, the bar is re-attached automatically.</p>
+  <p><b>Shortcuts</b> (on the video on screen):<br>
+  <code>Space</code>/<code>K</code> play-pause · <code>J</code>/<code>L</code> ±10s · <code>←</code>/<code>→</code> ±5s · <code>↑</code>/<code>↓</code> volume · <code>M</code> mute · <code>F</code> fullscreen</p>
+  <script src="popup.js"></script>
+</body>
+</html>

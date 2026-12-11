@@ -1,0 +1,63 @@
+/* Insta Video Controls - overlay bar */
+.ivc-wrap {
+  position: relative !important;
+}
+.ivc-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.75));
+  color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  pointer-events: auto;
+  box-sizing: border-box;
+}
+.ivc-wrap:hover .ivc-bar,
+.ivc-bar.ivc-paused,
+.ivc-bar.ivc-show {
+  opacity: 1;
+}
+.ivc-bar button {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+.ivc-bar button:hover {
+  background: rgba(255,255,255,0.2);
+}
+.ivc-bar .ivc-time {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+.ivc-bar input[type="range"] {
+  cursor: pointer;
+  accent-color: #fff;
+  flex: 1;
+  min-width: 40px;
+  height: 4px;
+}
+.ivc-bar input.ivc-volume {
+  flex: 0 0 60px;
+  width: 60px;
+}
+.ivc-bar .ivc-speed {
+  font-size: 12px;
+  font-weight: 600;
+  min-width: 34px;
+}
